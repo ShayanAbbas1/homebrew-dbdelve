@@ -1,6 +1,6 @@
 cask "dbdelve@nightly" do
-  version "0.8.1-nightly.20261207.65"
-  sha256 "e10a38e424825cad527e1b971c29d3a6f164c0b251983b5b684adef556af1626"
+  version "0.8.2-nightly.20261208.67"
+  sha256 "be76275c7d144a41dd9576f40d065db835d3df757a78295b31dbcb6b6e2f941d"
 
   url "https://github.com/ShayanAbbas1/dbdelve/releases/download/v#{version}/DBDelve-Nightly-#{version}.dmg"
   name "DBDelve Nightly"
