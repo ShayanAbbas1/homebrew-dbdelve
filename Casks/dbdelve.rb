@@ -1,6 +1,6 @@
 cask "dbdelve" do
-  version "0.8.2"
-  sha256 "2fa9be75166248bf355eecdeaa9023ed3b5fe2e0f8f27ca79bd96d9c3b8dd5d9"
+  version "0.9.0"
+  sha256 "5d94d2b44112fe06d4fbf9dd96ee43e89a4fccc6d81603efeb7b565099ba233a"
 
   url "https://github.com/ShayanAbbas1/dbdelve/releases/download/v#{version}/DBDelve-#{version}.dmg"
   name "DBDelve"
